@@ -1,1 +1,0 @@
-Below are some frequently asked questions to help get you set up and using the module
